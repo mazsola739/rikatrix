@@ -2,6 +2,7 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { THEMES } from '../engine/palette'
 import { LINKS, MOUSE_EFFECT_NAMES, THEME_NAMES } from '../labels'
 import { updateSettings, useSettings } from '../settings'
+import { ContactDialog } from './ContactDialog'
 import { Demo, useDemo } from './Demo'
 import './showcase.css'
 
@@ -296,8 +297,14 @@ export function Showcase() {
         </section>
       </main>
 
+      {/* Like the footers of my other project pages: years and stack, a joke line, then the links. */}
       <footer className="footer">
-        Made by <a href={LINKS.portfolio}>mazsola739</a> · <a href={LINKS.repo}>Source on GitHub</a> · MIT license
+        <p>2026 · React, TypeScript, Canvas, Lively Wallpaper</p>
+        <p>Green rain dyed pink, falling on the desktop all day, and not one umbrella sold.</p>
+        {/* A div, not a p: the Contact me window inside it has headings and paragraphs. */}
+        <div>
+          <a href={LINKS.portfolio}>Portfolio</a> · <a href={LINKS.repo}>GitHub</a> · <ContactDialog />
+        </div>
       </footer>
     </div>
   )

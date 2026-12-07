@@ -1,0 +1,139 @@
+/* The Contact me link of the footer and its window: a glass card like the steps and features. */
+.site .linkbtn {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ice);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.contact {
+  width: min(28rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: rgb(6 16 42 / 0.92);
+  backdrop-filter: blur(14px);
+  color: var(--ink);
+  font: 15px/1.5 'Segoe UI', system-ui, sans-serif;
+  text-align: left;
+  box-shadow: 0 20px 60px rgb(0 0 0 / 0.5);
+}
+
+.contact[open] {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow: hidden;
+}
+
+.contact::backdrop {
+  background: rgb(2 6 20 / 0.6);
+}
+
+.contact__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.contact h2 {
+  margin: 0;
+  color: #fff;
+  font: 400 24px/1.2 var(--display);
+}
+
+.contact__lead {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.contact__close {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.06);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.contact__close:hover {
+  background: rgb(255 255 255 / 0.14);
+}
+
+.contact__form {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 0;
+}
+
+.contact__form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: var(--muted);
+  font: 400 14px/1.4 var(--display);
+}
+
+.contact__grow {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.contact__form input,
+.contact__form textarea {
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: rgb(255 255 255 / 0.05);
+  color: var(--ink);
+  font: inherit;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.contact__form textarea {
+  flex: 1 1 auto;
+  min-height: 4.5rem;
+  resize: none;
+}
+
+.contact__form input:focus,
+.contact__form textarea:focus {
+  border-color: var(--pink);
+  outline: none;
+}
+
+.contact__actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.contact__status {
+  flex: 1;
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.contact .btn {
+  padding: 11px 20px;
+  font-size: 15px;
+}
+
+.contact__note {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}

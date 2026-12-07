@@ -522,10 +522,24 @@
 }
 
 .footer {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
   padding: 8px 24px 40px;
   color: var(--muted);
   font: 400 14px/1.6 var(--display);
   text-align: center;
+}
+
+.footer p {
+  margin: 0;
+  text-wrap: balance;
+}
+
+@media (max-width: 640px) {
+  .footer {
+    font-size: 12.5px;
+  }
 }
 
 @media (max-width: 860px) {
