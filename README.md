@@ -135,3 +135,8 @@ You can extend the list in `src/engine/sprites.ts`.
   description and link in the Lively library, `thumbnail.jpg` its picture there.
 - `site-public/`: goes onto the showcase page (`preview.jpg` is the image shown when the link is
   shared).
+
+## Support
+
+If the pink rain brightens your desktop, you can [sponsor me](https://mazsola739.github.io/mazsola739/support/) 🦄
+(GitHub Sponsors).

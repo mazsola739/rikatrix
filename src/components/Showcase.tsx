@@ -303,7 +303,8 @@ export function Showcase() {
         <p>Green rain dyed pink, falling on the desktop all day, and not one umbrella sold.</p>
         {/* A div, not a p: the Contact me window inside it has headings and paragraphs. */}
         <div>
-          <a href={LINKS.portfolio}>Portfolio</a> · <a href={LINKS.repo}>GitHub</a> · <ContactDialog />
+          <a href={LINKS.portfolio}>Portfolio</a> · <a href={LINKS.repo}>GitHub</a> · <a href={LINKS.support}>Sponsor me</a> ·{' '}
+          <ContactDialog />
         </div>
       </footer>
     </div>

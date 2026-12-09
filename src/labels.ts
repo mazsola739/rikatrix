@@ -6,5 +6,6 @@ export const LINKS = {
   download: 'https://github.com/mazsola739/rikatrix/releases/latest/download/rikatrix.zip',
   repo: 'https://github.com/mazsola739/rikatrix',
   portfolio: 'https://mazsola739.github.io/mazsola739/',
+  support: 'https://mazsola739.github.io/mazsola739/support/',
   lively: 'https://www.rocksdanister.com/lively/',
 }
