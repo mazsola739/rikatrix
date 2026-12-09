@@ -159,7 +159,7 @@ const STEPS: { title: string; text: ReactNode }[] = [
     title: 'Get Lively Wallpaper',
     text: (
       <>
-        It's free in the Microsoft Store, see <a href={LINKS.lively}>rocksdanister.com/lively</a>.
+        It's free in the Microsoft Store, see <a href={LINKS.lively} target="_blank" rel="noopener">rocksdanister.com/lively</a>.
       </>
     ),
   },
@@ -196,11 +196,14 @@ export function Showcase() {
   return (
     <div className={ready ? 'site site--ready' : 'site'}>
       <nav className="nav">
-        <a className="pill" href={LINKS.portfolio}>
+        <a className="pill" href={LINKS.portfolio} target="_blank" rel="noopener">
           Portfolio
         </a>
-        <a className="pill" href={LINKS.repo}>
+        <a className="pill" href={LINKS.repo} target="_blank" rel="noopener">
           GitHub
+        </a>
+        <a className="pill" href={LINKS.support} target="_blank" rel="noopener">
+          Sponsor me
         </a>
       </nav>
 
@@ -298,12 +301,23 @@ export function Showcase() {
       </main>
 
       {/* Like the footers of my other project pages: years and stack, a joke line, then the links. */}
-      <footer className="footer">
+      <footer className="glass footer">
         <p>2026 · React, TypeScript, Canvas, Lively Wallpaper</p>
         <p>Green rain dyed pink, falling on the desktop all day, and not one umbrella sold.</p>
         {/* A div, not a p: the Contact me window inside it has headings and paragraphs. */}
         <div>
-          <a href={LINKS.portfolio}>Portfolio</a> · <a href={LINKS.repo}>GitHub</a> · <a href={LINKS.support}>Sponsor me</a> ·{' '}
+          <a href={LINKS.portfolio} target="_blank" rel="noopener">
+            Portfolio
+          </a>{' '}
+          ·{' '}
+          <a href={LINKS.repo} target="_blank" rel="noopener">
+            GitHub
+          </a>{' '}
+          ·{' '}
+          <a href={LINKS.support} target="_blank" rel="noopener">
+            Sponsor me
+          </a>{' '}
+          ·{' '}
           <ContactDialog />
         </div>
       </footer>
